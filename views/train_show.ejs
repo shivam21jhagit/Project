@@ -1,0 +1,12 @@
+<h2>Train Details</h2>
+
+<p>Name: <%= train.trainName %></p>
+
+<form action="/train/<%= train._id %>" method="POST">
+    <input value="<%= train.trainName %>" readonly>
+    <input name="time" value="<%= train.time %>">
+    <input name="seatsLeft" value="<%= train.seatsLeft %>">
+    <button>Update</button>
+</form>
+
+<a href="/train">Back</a>

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Train App</title>
+</head>
+<body>
+
+<div style="position:absolute; right:20px;">
+    <% if(user){ %>
+        Welcome <%= user.username %> |
+        <a href="/logout">Logout</a>
+    <% } else { %>
+        <a href="/login">Login</a>
+    <% } %>
+</div>
+
+<h1>🚆 Train App</h1>
+
+<%- body %>
+
+</body>
+</html>

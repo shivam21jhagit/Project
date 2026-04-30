@@ -1,0 +1,19 @@
+<h2>All Trains</h2>
+
+<ul>
+    <% trains.forEach(t => { %>
+        <li>
+            <%= t.trainName %> |
+            <a href="/train/<%= t._id %>">View</a> |
+            <a href="/train/<%= t._id %>/delete">Delete</a>
+        </li>
+    <% }) %>
+</ul>
+
+<h3>Add Train</h3>
+<form action="/train" method="POST">
+    <input name="trainName" placeholder="Train Name" required>
+    <input name="time" placeholder="Time" required>
+    <input name="seatsLeft" type="number" placeholder="Seats">
+    <button>Add</button>
+</form>
